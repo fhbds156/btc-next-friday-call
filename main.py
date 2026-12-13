@@ -13,9 +13,9 @@ import stat
 from pathlib import Path
 
 LINE = (
-    "Bitcoin, Friday Dec 18: $50,840. $1.55B of Deribit weekly options "
-    "expire that morning with max pain at $51,000; hedging flows pin "
-    "spot just below it."
+    "Bitcoin, Friday Dec 18: $50,840, up from $47,700. $1.55B of Deribit "
+    "weekly options expire that morning with max pain at $51,000; "
+    "hedging pins spot just below."
 )
 
 
