@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
 """Write the one-line Bitcoin call for Friday Dec 18, 2026 to entry.txt.
 
-The call: $50,840, just under the $51,000 max-pain strike of the $1.55B
-Deribit weekly options expiring that morning (08:00 UTC, Dec 18), where
-dealer hedging flows tend to pin spot into expiry. Spot was ~$47,700 on
-Dec 13 after an ~11% weekly bounce off the ~$41k washout low, so the
-target is a +6.6% drift toward the pin, inside one weekly sigma.
+Refreshed Dec 14: spot $47,740 (Finnhub, 01:02 UTC), and the Dec 18
+Deribit weekly still carries $1.57B open interest with max pain at
+$51,000 (f1ow, Dec 13 22:29 UTC), put/call 0.77. That strike is also
+where the Dec 9 bounce topped out near $51,081, so $51k is both the
+expiry pin and the bounce ceiling; the call sits $160 under it, a
++6.5% drift from spot into the 08:00 UTC expiry.
 """
 
 import os
@@ -13,9 +14,9 @@ import stat
 from pathlib import Path
 
 LINE = (
-    "Bitcoin, Friday Dec 18: $50,840, up from $47,700. $1.55B of Deribit "
-    "weekly options expire that morning with max pain at $51,000; "
-    "hedging pins spot just below."
+    "Friday Dec 18 Bitcoin: $50,840, up from $47,740. $1.57B of Deribit "
+    "weeklies expire 08:00 UTC, max pain $51,000 (Dec 9's high); "
+    "dealer hedging pins spot under."
 )
 
 
